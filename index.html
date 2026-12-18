@@ -541,7 +541,7 @@ Bell may route but never own.</code></pre>
       <div class="card">
         <div class="num">A</div>
         <h5>Belief Break</h5>
-        <div class="desc"><b>Once, with verification.</b> Used to break an old mental model the first time it happens. Inform + quiz = one atomic moment. Never repeated.</div>
+        <div class="desc"><b>Until answered, with verification.</b> Used to break an old mental model the first time it happens. Inform + quiz = one atomic moment. Shown at most once a day until the quiz is attempted; never repeated after that.</div>
       </div>
       <div class="card">
         <div class="num">B</div>
@@ -620,7 +620,7 @@ Bell may route but never own.</code></pre>
       <thead><tr><th>Constraint</th><th>Rule</th></tr></thead>
       <tbody>
         <tr><td><b>When</b></td><td>Only on belief-break events. Never on task corrections or permanent guidance.</td></tr>
-        <tr><td><b>Frequency</b></td><td>Once per event type per CSP. Forever. No repetition. No "refresh quiz."</td></tr>
+        <tr><td><b>Frequency</b></td><td>At most once a day per event type per CSP, until the quiz is attempted (right or wrong). After the attempt: never again. No "refresh quiz." No total cap (amended 18 Dec 2026).</td></tr>
         <tr><td><b>Length</b></td><td>One question. Not two. Not three. <b>One.</b></td></tr>
         <tr><td><b>Delivery</b></td><td>Inline — immediately after inform dismiss (same flow, next screen). Mandatory. No skip.</td></tr>
         <tr><td><b>Blocking</b></td><td>One question, 2–3 options. 5 seconds. Not "blocking execution" — completing the belief break.</td></tr>
@@ -1091,7 +1091,7 @@ ANSWER → WRONG → correction shown + correct answer highlighted.
         <li>Never make bell a second work queue</li>
         <li>Never duplicate the same explanation across multiple surfaces</li>
         <li>Never use sound/haptic for everything (Level 3 gated)</li>
-        <li>Never repeat first-time belief-break interrupts forever</li>
+        <li>Never repeat a belief-break interrupt after the quiz is attempted; before that, at most once a day</li>
         <li>Never expose internal mechanics CSPs can optimize against</li>
         <li>Never create two separate attention systems for system events and human messages</li>
         <li>Never show/hide drilldown sections based on attention state (stable layout)</li>

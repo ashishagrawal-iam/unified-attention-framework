@@ -158,7 +158,7 @@ Every attention item must be classified by **lifetime**, not just by event type.
 
 | Class | Name | Behavior |
 |-------|------|----------|
-| **A** | **Belief Break** | **Once, with verification.** Used to break an old mental model the first time it happens. Inform + quiz = one atomic moment. Never repeated. |
+| **A** | **Belief Break** | **Until answered, with verification.** Used to break an old mental model the first time it happens. Inform + quiz = one atomic moment. Shown at most once a day until the quiz is attempted; never repeated after that. |
 | **B** | **Task Correction** | **Repeatable in context.** Used when an execution error or state issue recurs on a task. Stays in task context. |
 | **C** | **Permanent Guidance** | **Continuous.** Used for state truths that must remain visible while true. No one-time logic. No educational framing. |
 
@@ -216,7 +216,7 @@ Every attention item must be classified by **lifetime**, not just by event type.
 | Constraint | Rule |
 |------------|------|
 | **When** | Only on belief-break events. Never on task corrections or permanent guidance. |
-| **Frequency** | Once per event type per CSP. Forever. No repetition. No "refresh quiz." |
+| **Frequency** | At most once a day per event type per CSP, until the quiz is attempted (right or wrong). After the attempt: never again. No "refresh quiz." No total cap (amended 18 Dec 2026). |
 | **Length** | One question. Not two. Not three. **One.** |
 | **Delivery** | Inline — immediately after inform dismiss (same flow, next screen). Mandatory. No skip. |
 | **Blocking** | One question, 2–3 options. 5 seconds. Not "blocking execution" — completing the belief break. |
@@ -586,7 +586,7 @@ Help is not universal. It should not become a parallel comfort layer.
 > - Never make bell a second work queue
 > - Never duplicate the same explanation across multiple surfaces
 > - Never use sound/haptic for everything (Level 3 gated)
-> - Never repeat first-time belief-break interrupts forever
+> - Never repeat a belief-break interrupt after the quiz is attempted; before that, at most once a day
 > - Never expose internal mechanics CSPs can optimize against
 > - Never create two separate attention systems for system events and human messages
 > - Never show/hide drilldown sections based on attention state (stable layout)
